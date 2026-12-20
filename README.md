@@ -2,17 +2,34 @@
 
 A single-file developer badge with project examples and a downloadable contact card that works offline.
 
-**Live link** · [LIVE LINK]
+**Live demo: [https://portfoliocard-blue.vercel.app/](https://portfoliocard-blue.vercel.app/)** &nbsp; <a href="https://portfoliocard-blue.vercel.app/"><kbd>🟢 Live</kbd></a>
+
+## Preview
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="docs/screenshot-dark.png" width="380" alt="Ayush Gupta’s dark charcoal profile badge with an orange contact button">
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="docs/screenshot-light.png" width="380" alt="Ayush Gupta’s cream profile badge with a black contact button">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Dark mode</strong></td>
+    <td align="center"><strong>Light mode</strong></td>
+  </tr>
+</table>
 
 Built for the AveFold Software Engineer practical assignment using OpenAI Codex
 
 ## About me
 
-Full-stack developer building AI-powered products, from APIs to polished UIs.
+I’m a full-stack Software Engineer (SDE-1) building AI-powered products end to end, from backend APIs to polished React.js interfaces. I specialize in Java and Spring Boot for REST APIs with JWT authentication, and I also work with JPA/Hibernate, Node.js, MySQL, PostgreSQL, and MongoDB.
 
-I’m a Software Engineer at Ethara AI in Gurugram, Haryana. I build Python tools for LLM evaluation and work on model training through supervised fine-tuning (SFT), reinforcement learning from human feedback (RLHF), and prompt engineering.
+I’ve built a chatbot using the Groq API, and at Ethara AI I build Python tools for LLM evaluation and work on AI agents, LLM training (SFT and RLHF), prompt engineering, and red-teaming. My B.Tech in Computer Science and Engineering (AI/ML) at AKTU Lucknow (2022–2026) gave me a strong foundation in machine learning.
 
-**Education** · B.Tech in Computer Science and Engineering (AI/ML), AKTU Lucknow, 2022–2026
+I’ve delivered 3+ production web applications and am comfortable writing clean, testable code in Agile teams using Docker, Git, and CI.
 
 **Contact** · [GitHub](https://github.com/ayushgupta1062) · [LinkedIn](https://linkedin.com/in/ayush-gupta-851612295) · [ayush.gupta1062@gmail.com](mailto:ayush.gupta1062@gmail.com)
 
@@ -41,11 +58,12 @@ December 2025–April 2026
 
 | Area | Skills |
 | --- | --- |
-| AI and LLMs | SFT, RLHF, prompt engineering, AI agents |
-| Languages | Python, Java, JavaScript, SQL |
-| Web and APIs | Spring Boot, Node.js, React.js, REST APIs, JWT |
-| Databases and platforms | MySQL, MongoDB, PostgreSQL, Supabase |
-| Tools | Git, Docker, Postman, Swagger, Linux |
+| Backend | Java, Spring Boot, REST APIs, JWT, JPA/Hibernate, Node.js |
+| AI/LLM | LLM training, SFT, RLHF, prompt engineering, AI agents, LLM evaluation |
+| Frontend | React.js, Next.js, HTML5, CSS3 |
+| Databases | MySQL, PostgreSQL, MongoDB, Supabase |
+| Tools/DevOps | Git, GitHub, Docker, Postman, Swagger, Linux |
+| Fundamentals | DSA, OOP, DBMS, System Design, Agile/Scrum |
 
 ## Features
 
